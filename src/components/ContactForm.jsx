@@ -6,7 +6,7 @@ const ContactForm = ({ isDarkMode }) => {
     useEffect(() => {
         const timer = setTimeout(() => {
             setIsOpen(true);
-        }, 60);
+        }, 60000);
         return () => clearTimeout(timer);
     }, []);
 
